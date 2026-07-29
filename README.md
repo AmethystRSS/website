@@ -9,3 +9,20 @@ Built with:
 -   [Next.js](https://nextjs.org)
 -   [Tailwind CSS](https://tailwindcss.com)
 -   [Content Collections](https://www.content-collections.dev/)
+
+## Support form
+
+`/support` posts bug reports and suggestions to [Web3Forms](https://web3forms.com), which
+emails them on to support@amethyst.news. The site is a static export, so there is no
+server to send mail from — the browser posts directly to the Web3Forms API.
+
+To set it up:
+
+1.  Create an access key at [web3forms.com](https://web3forms.com) using **support@amethyst.news**.
+    Web3Forms sends submissions to whichever address the key is registered to.
+2.  Add the key as a repository secret named `WEB3FORMS_ACCESS_KEY`. The publish
+    workflow passes it to the build as `NEXT_PUBLIC_WEB3FORMS_KEY`.
+3.  For local development, copy `.env.example` to `.env.local` and fill in the key.
+
+If the key is missing, the form is replaced by a `mailto:` fallback instead of failing
+silently.

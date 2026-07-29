@@ -24,6 +24,7 @@ export default function Footer() {
 				<a href="https://x.com/DylanMcD8">Dylan McDonald</a>.
 			</p>
 			<p>
+				<Link href="/support">Support</Link> &bull;{" "}
 				<Link href="/privacy">Privacy Policy</Link> &bull;{" "}
 				<a href="https://dl.amethyst.news/AmethystPressKit.zip">Press Kit</a>
 			</p>
