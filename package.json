@@ -25,6 +25,7 @@
 		"eslint-config-next": "14.2.11",
 		"next-export-optimize-images": "^4.5.0",
 		"postcss": "^8",
+		"remark-gfm": "^4.0.1",
 		"tailwindcss": "^3.4.7",
 		"typescript": "^5"
 	}

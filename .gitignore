@@ -37,3 +37,7 @@ next-env.d.ts
 
 # content collections
 .content-collections/
+
+# unpublished writing
+/articles/drafts/
+/docs/blog-plan.md

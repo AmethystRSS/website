@@ -10,6 +10,14 @@ Built with:
 -   [Tailwind CSS](https://tailwindcss.com)
 -   [Content Collections](https://www.content-collections.dev/)
 
+## Writing
+
+-   `posts/` holds release posts, shown at `/updates`.
+-   `articles/` holds blog articles, shown at `/blog`. The blog stays hidden until there's at
+    least one.
+-   `articles/drafts/` is gitignored, and its articles only show up in `next dev`. To publish
+    one, move it up into `articles/`. The build fails if it still has TODO notes.
+
 ## Support form
 
 `/support` posts bug reports and suggestions to [Web3Forms](https://web3forms.com), which
