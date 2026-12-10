@@ -9,6 +9,7 @@ export function generateMetadata({ params }: { params: { slug: string } }) {
 	return {
 		title: post.title,
 		description: post.summary,
+		alternates: { canonical: `/updates/${post._meta.path}` },
 	};
 }
 
@@ -17,8 +18,6 @@ export function generateStaticParams() {
 		slug: post._meta.path,
 	}));
 }
-
-export const dynamicParams = false; // Don't attempt to generate post pages at runtime
 
 export default function Post({ params }: { params: { slug: string } }) {
 	const post = allPosts.find((post) => post._meta.path === params.slug);

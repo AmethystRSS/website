@@ -6,6 +6,7 @@ export const metadata: Metadata = {
 	title: "Updates",
 	description:
 		"Stay up to date with the latest Amethyst news, updates, and features.",
+	alternates: { canonical: "/updates" },
 };
 
 export default function Updates() {
