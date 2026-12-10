@@ -9,10 +9,10 @@ const inter = Inter({ subsets: ["latin"] });
 export const metadata: Metadata = {
 	title: {
 		template: "%s — Amethyst",
-		default: "Amethyst — RSS without the mess",
+		default: "Amethyst — RSS Reader for iPhone, iPad, and Mac",
 	},
 	description:
-		"Amethyst is a beautifully designed news app for Apple platforms, built to be simple and easy to use.",
+		"Amethyst is a clean, native RSS reader for iPhone, iPad, Mac, Apple Watch, and Vision Pro, with push notifications, iCloud sync, and a built-in reader. Free to download.",
 	itunes: {
 		appId: "6758023629",
 	},

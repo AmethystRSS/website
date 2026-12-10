@@ -28,7 +28,7 @@ export default function About() {
 				Amethyst development kicked off in late 2024 - and slowly made
 				its way to be over the past year and a half or so. It fully
 				embraces Liquid Glass, and is available on iPhone, iPad, Mac,
-				and Apple Vision Pro.
+				Apple Watch, and Apple Vision Pro.
 			</p>
 
 			<p>
@@ -38,10 +38,12 @@ export default function About() {
 			</p>
 
 			<p>
-				Amethyst is available for free on the App Store, fully featured,
-				for a limited time. Eventually, to use real-time push notifications, 
-				which does have ongoing server costs, you will be able to
-				subscribe to an Amethyst Plus subscription at a low cost.
+				Amethyst is free on the App Store, with no limit on how many
+				feeds you can follow, and push notifications for up to four of
+				them. Since real-time notifications do have ongoing server
+				costs, unlimited notifications are part of Amethyst Plus, along
+				with writer following, unlimited columns, and more ways to
+				customize the app.
 			</p>
 
 			<p>Development of Amethyst is made possible by the following people:</p>
