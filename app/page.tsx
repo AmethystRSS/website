@@ -1,8 +1,9 @@
 import Hero from "@/assets/Hero.webp";
+import HeroDark from "@/assets/HeroDark.webp";
 import { AppStoreIcon } from "@/components/Icons";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import { Metadata } from "next";
-import Image from "next/image";
+import { getImageProps } from "next/image";
 import Link from "next/link";
 import { ParallaxAurora } from "@/components/Aurora";
 
@@ -42,14 +43,7 @@ export default function Home() {
 				</Link>
 			</p>
 
-			<Image
-				src={Hero}
-				alt="Amethyst on various Apple devices"
-				placeholder="blur"
-				sizes="(max-width: 1152px) 100vw, 1152px"
-				priority
-				className="py-8"
-			/>
+			<HeroImage />
 
 			<section>
 				<SectionTitle>New in 1.2</SectionTitle>
@@ -68,6 +62,27 @@ export default function Home() {
 
 			<NewsletterSignup />
 		</main>
+	);
+}
+
+// Light and dark renders of the same layout. A <picture> swaps them on
+// prefers-color-scheme, which the site's `dark:` styles also follow.
+function HeroImage() {
+	const common = {
+		alt: "Amethyst on iPhone, iPhone Duo, Apple Watch, Mac, iPad, and Apple Vision Pro",
+		sizes: "(max-width: 1152px) 100vw, 1152px",
+		priority: true,
+	};
+	const {
+		props: { srcSet: darkSrcSet },
+	} = getImageProps({ ...common, src: HeroDark });
+	const { props: lightProps } = getImageProps({ ...common, src: Hero });
+
+	return (
+		<picture>
+			<source media="(prefers-color-scheme: dark)" srcSet={darkSrcSet} />
+			<img {...lightProps} alt={common.alt} className="py-8" />
+		</picture>
 	);
 }
 
