@@ -4,7 +4,7 @@ export default function PrivacyPolicy() {
 			<h1 className="mb-0 tracking-tight font-bold">Privacy Policy</h1>
 
 			<p>
-				<strong>Last updated on October 9th, 2026.</strong>
+				<strong>Last updated on December 22nd, 2026.</strong>
 			</p>
 
 			<p>
@@ -61,34 +61,7 @@ export default function PrivacyPolicy() {
 				with Sign in with Apple may be tied to some feed data, though
 				we&apos;ll only be
 				able to see which sources you chose to enable notifications
-				for. Your other sources stay private to us, except when you
-				ask for a news briefing with Summaries with Claude turned on
-				(more on that below).
-			</p>
-
-			<p>
-				Amethyst Plus subscribers can also have Claude, made by
-				Anthropic, write their news briefings. This is called
-				Summaries with Claude. It&apos;s off by default, and you can
-				turn it off anytime in Settings. When it&apos;s on and you ask
-				for a briefing, Amethyst sends the headlines, snippets, and
-				article text from the source you&apos;re catching up on, along
-				with the source&apos;s name and your device language, to our
-				server. The server passes them to Anthropic to write the
-				summary, without any of your account details. Briefings on
-				Apple Watch go through your iPhone the same way.
-			</p>
-
-			<p>
-				Our server doesn&apos;t store what&apos;s in your briefings. It
-				only keeps a count of how many briefings each account asks
-				for in a day, so it can enforce a daily limit, and that count
-				is deleted within about three days. Anthropic handles the
-				briefing content under its{" "}
-				<a href="https://www.anthropic.com/legal/commercial-terms">
-					commercial terms
-				</a>{" "}
-				with us.
+				for. Your other sources stay private to us.
 			</p>
 
 			<p>
