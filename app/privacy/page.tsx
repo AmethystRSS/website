@@ -4,7 +4,7 @@ export default function PrivacyPolicy() {
 			<h1 className="mb-0 tracking-tight font-bold">Privacy Policy</h1>
 
 			<p>
-				<strong>Last updated on December 28th, 2026.</strong>
+				<strong>Last updated on December 29th, 2026.</strong>
 			</p>
 
 			<p>
@@ -179,6 +179,15 @@ export default function PrivacyPolicy() {
 			</p>
 
 			<p>
+				On Apple devices, Muted Words hides headlines with the words or
+				phrases you choose. When you&apos;re signed in, that list is
+				also stored on our server, so it can filter your notifications
+				and the texts Amethyst sends you on iMessage. Filtering them is
+				part of Amethyst Plus, but the list is stored for free accounts
+				too. It stays there until you change it or delete your account.
+			</p>
+
+			<p>
 				Amethyst Plus subscribers can also have Claude, made by
 				Anthropic, write their news briefings. This is called
 				Summaries with Claude. It&apos;s off by default, and you can
@@ -258,11 +267,11 @@ export default function PrivacyPolicy() {
 				</a>
 				. Deletion is immediate and permanent: it removes your account,
 				linked Apple and Google sign-in methods, notification sources,
-				synced library data, device tokens, quiet hours, and if you
-				texted Amethyst on iMessage, your conversation, digests and
-				link records. A connected iMessage line is released from Photon
-				on a best-effort basis. Local copies on your devices remain
-				until you clear app data or uninstall Amethyst. Purchase
+				synced library data, device tokens, quiet hours, muted words,
+				and if you texted Amethyst on iMessage, your conversation,
+				digests and link records. A connected iMessage line is released
+				from Photon on a best-effort basis. Local copies on your devices
+				remain until you clear app data or uninstall Amethyst. Purchase
 				records stay with Apple, Google Play, and RevenueCat after you
 				delete your account, and deleting your Amethyst account does
 				not cancel an active App Store or Google Play subscription.
