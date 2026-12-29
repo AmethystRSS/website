@@ -4,7 +4,7 @@ export default function PrivacyPolicy() {
 			<h1 className="mb-0 tracking-tight font-bold">Privacy Policy</h1>
 
 			<p>
-				<strong>Last updated on December 22nd, 2026.</strong>
+				<strong>Last updated on December 29th, 2026.</strong>
 			</p>
 
 			<p>
@@ -62,6 +62,15 @@ export default function PrivacyPolicy() {
 				we&apos;ll only be
 				able to see which sources you chose to enable notifications
 				for. Your other sources stay private to us.
+			</p>
+
+			<p>
+				Muted Words hides headlines with the words or phrases you
+				choose. When you&apos;re signed in, that list is also stored on
+				our server, so it can hold back notifications for headlines that
+				match. Holding them back is part of Amethyst Plus, but the list
+				is stored for free accounts too. It stays there until you change
+				it or delete your account.
 			</p>
 
 			<p>
