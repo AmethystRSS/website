@@ -30,12 +30,14 @@ export default function PrivacyPolicy() {
 				on—it stays off until you explicitly enable it. When you turn
 				Amethyst Sync on, our server stores your feeds, groups,
 				ordering, favorites, per-feed preferences, bookmarks, followed
-				writers, read state, podcast playback positions, and profile
-				reading activity so your devices can sync. Cached article
-				bodies, offline downloads, and device-specific appearance or
-				delivery settings are never synced. You can turn Amethyst Sync
-				off at any time. What&apos;s already in your account then stays
-				on our server until you delete your account.
+				writers, read state, podcast playback positions, profile
+				reading activity, your Today layout, saved searches and
+				interests, and podcast suggestions you&apos;ve turned down so
+				your devices can sync. Cached article bodies, offline
+				downloads, and device-specific appearance or delivery settings
+				are never synced. You can turn Amethyst Sync off at any time.
+				What&apos;s already in your account then stays on our server
+				until you delete your account.
 			</p>
 
 			<p>
