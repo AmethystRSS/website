@@ -4,7 +4,7 @@ export default function PrivacyPolicy() {
 			<h1 className="mb-0 tracking-tight font-bold">Privacy Policy</h1>
 
 			<p>
-				<strong>Last updated on December 30th, 2026.</strong>
+				<strong>Last updated on December 31st, 2026.</strong>
 			</p>
 
 			<p>
@@ -174,6 +174,24 @@ export default function PrivacyPolicy() {
 			</p>
 
 			<p>
+				On Apple devices, Amethyst Plus subscribers can also get
+				notifications about a story they follow on Today. While
+				they&apos;re on, our server stores the story&apos;s name, the
+				words it uses to recognize new coverage, and up to 12 of the
+				story&apos;s headlines, and checks your feeds for more. Private
+				feeds, such as ones whose address contains a password or access
+				token, are left out. All of it is deleted when you turn those
+				notifications off, stop following the story, sign out on the
+				device you followed it on, or delete your account. It&apos;s
+				also deleted once the app hasn&apos;t connected for a month, or
+				for a week if there&apos;s been nothing new. If you mute a story
+				from one of its notifications, only an ID for it is kept, so
+				your other devices stay quiet too, for up to 90 days after the
+				app last checks on it. Stories you follow on Today without
+				notifications aren&apos;t sent to our server for this.
+			</p>
+
+			<p>
 				Amethyst Plus subscribers can also text Amethyst on iMessage,
 				to get digests of their feeds, headlines, and updates on
 				developing stories, and to ask about the news. If you connect,
@@ -226,8 +244,8 @@ export default function PrivacyPolicy() {
 				. Deletion is immediate and permanent: it removes your account,
 				linked Apple and Google sign-in methods, notification sources,
 				synced library data, device tokens, quiet hours, muted words,
-				and if you texted Amethyst on iMessage, your conversation,
-				digests and link records. A connected iMessage line is released
+				followed stories, and if you texted Amethyst on iMessage, your
+				conversation, digests and link records. A connected iMessage line is released
 				from Photon on a best-effort basis. Local copies on your devices
 				remain until you clear app data or uninstall Amethyst. Purchase
 				records stay with Apple, Google Play, and RevenueCat after you
