@@ -4,7 +4,7 @@ export default function PrivacyPolicy() {
 			<h1 className="mb-0 tracking-tight font-bold">Privacy Policy</h1>
 
 			<p>
-				<strong>Last updated on December 29th, 2026.</strong>
+				<strong>Last updated on December 30th, 2026.</strong>
 			</p>
 
 			<p>
@@ -34,7 +34,8 @@ export default function PrivacyPolicy() {
 				reading activity so your devices can sync. Cached article
 				bodies, offline downloads, and device-specific appearance or
 				delivery settings are never synced. You can turn Amethyst Sync
-				off or delete your account at any time.
+				off at any time. What&apos;s already in your account then stays
+				on our server until you delete your account.
 			</p>
 
 			<p>
@@ -140,29 +141,14 @@ export default function PrivacyPolicy() {
 				turn notifications on for, and your device&apos;s push
 				notification token (Apple Push Notification service on Apple
 				devices, or Firebase Cloud Messaging on Android). Your other
-				sources stay private to us unless you turn on Amethyst Sync,
-				Sync Whole Library, ask for a news briefing with Summaries with
-				Claude turned on, or text Amethyst on iMessage (more on each
-				below). With every request, the app also tells our server its
-				build number and which platform it&apos;s running on (iOS,
-				macOS, visionOS, watchOS, or Android). The server keeps the
-				latest build your account used on each platform, and roughly
-				when each one last connected (updated about once a day). These
-				are deleted with your account.
-			</p>
-
-			<p>
-				Sync Whole Library is an optional Amethyst Plus feature, and
-				it&apos;s off until you turn it on. When it&apos;s on, every
-				feed in your library is sent to and stored on our server, with
-				its name, the group it&apos;s in, and your device&apos;s time
-				zone. Turning it off on the device that turned it on removes
-				your library from the server. If your Plus subscription ends,
-				the library already on the server stays there until you turn
-				Sync Whole Library off or delete your account. When you delete
-				your account, Sync Whole Library is switched off on that
-				device, and it&apos;s never carried over to a different account
-				that signs in on the same device.
+				sources stay private to us unless you turn on Amethyst Sync or
+				text Amethyst on iMessage (more on that below). With every
+				request, the app also tells our server its build number and
+				which platform it&apos;s running on (iOS, macOS, visionOS,
+				watchOS, or Android). The server keeps the latest build your
+				account used on each platform, and roughly when each one last
+				connected (updated about once a day). These are deleted with
+				your account.
 			</p>
 
 			<p>
@@ -173,9 +159,9 @@ export default function PrivacyPolicy() {
 				haven&apos;t set up any quiet hours. If you do, it also stores
 				your schedules: their names, days and times, and the feeds and
 				groups they cover. Groups are stored as anonymous IDs, without
-				their names. Unless Sync Whole Library is on, only feeds you
-				have notifications on for are included. All of this is deleted
-				with your account.
+				their names. Feeds you don&apos;t have notifications on for are
+				included only if you&apos;ve turned on Amethyst Sync. All of
+				this is deleted with your account.
 			</p>
 
 			<p>
@@ -185,34 +171,6 @@ export default function PrivacyPolicy() {
 				and the texts Amethyst sends you on iMessage. Filtering them is
 				part of Amethyst Plus, but the list is stored for free accounts
 				too. It stays there until you change it or delete your account.
-			</p>
-
-			<p>
-				Amethyst Plus subscribers can also have Claude, made by
-				Anthropic, write their news briefings. This is called
-				Summaries with Claude. It&apos;s off by default, and you can
-				turn it off anytime in Settings. When it&apos;s on and you ask
-				for a briefing, Amethyst sends the headlines, snippets, and
-				article text from the source you&apos;re catching up on, along
-				with the source&apos;s name and your device language, to our
-				server. The server passes them to Anthropic to write the
-				summary, without any of your account details. Briefings on
-				Apple Watch go through your iPhone the same way.
-			</p>
-
-			<p>
-				Our server doesn&apos;t store what&apos;s in your briefings. It
-				only keeps a count of how many briefings you ask for in a day,
-				so it can enforce a daily limit. That count is kept against a
-				one-way scrambled (SHA-256) version of your Sign in with Apple
-				identifier rather than your account, so it isn&apos;t removed
-				the moment you delete your account, but every briefing count is
-				deleted automatically within about three days. Anthropic handles
-				the briefing content under its{" "}
-				<a href="https://www.anthropic.com/legal/commercial-terms">
-					commercial terms
-				</a>{" "}
-				with us.
 			</p>
 
 			<p>
